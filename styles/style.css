@@ -1,0 +1,262 @@
+:root {
+  --black: #0D0208;
+  --pink: #ED64F5;
+  --lime: #00FF41;
+}
+
+
+@font-face {
+  font-family: Nunito;
+  src: url('https://sadhost.neocities.org/fonts/Nunito-Regular.ttf');
+}
+
+@font-face {
+  font-family: Nunito;
+  src: url('https://sadhost.neocities.org/fonts/Nunito-Bold.ttf');
+  font-weight: bold;
+}
+
+@font-face {
+  font-family: Nunito;
+  src: url('https://sadhost.neocities.org/fonts/Nunito-Italic.ttf');
+  font-style: italic;
+}
+
+@font-face {
+  font-family: Nunito;
+  src: url('https://sadhost.neocities.org/fonts/Nunito-BoldItalic.ttf');
+  font-style: italic;
+  font-weight: bold;
+}
+
+.crt:after,
+.crt:before {
+  bottom: 0;
+  top: 0;
+  left: 0;
+  content: " ";
+  display: block;
+  pointer-events: none;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: 2
+}
+
+.crt:before {
+  background: linear-gradient(hsla(0, 6%, 7%, 0) 50%, rgba(0, 0, 0, .25) 0), linear-gradient(90deg, rgba(255, 0, 0, .06), rgba(0, 255, 0, .02), rgba(0, 0, 255, .06));
+  background-size: 100% 2px, 3px 100%
+}
+
+.crt {
+  text-shadow: .4389924193px 0 1px rgba(0, 30, 255, .5), -.4389924193px 0 1px rgba(255, 0, 80, .3), 0 0 3px
+}
+
+body {
+  font-family: 'Courier New', Courier, monospace;
+  margin: 0;
+  background-color: var(--black);
+  color: var(--lime);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* the "container" is what wraps your entire website */
+/* if you want something (like the header) to be Wider than
+the other elements, you will need to move that div outside
+of the container */
+#container {
+  max-width: 900px;
+  /* this is the width of your layout! */
+  /* if you change the above value, scroll to the bottom
+and change the media query according to the comment! */
+  margin: 0 auto;
+  /* this centers the entire page */
+}
+
+/* the area below is for all links on your page
+EXCEPT for the navigation */
+#container a {
+  color: var(--pink);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+#header {
+  width: 100%;
+  background-color: var(--black);
+  /* header color here! */
+  height: 150px;
+  /* this is only for a background image! */
+  /* if you want to put images IN the header, 
+you can add them directly to the <div id="header"></div> element! */
+  background-image: var(--header-image);
+  background-size: 100%;
+}
+
+/* navigation section!! */
+#navbar {
+  height: 40px;
+  background-color: var(--black);
+  /* navbar color */
+  width: 100%;
+}
+
+#navbar ul {
+  display: flex;
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+  justify-content: space-evenly;
+}
+
+#navbar li {
+  padding-top: 10px;
+}
+
+/* navigation links*/
+#navbar li a {
+  color: var(--pink);
+  /* navbar text color */
+  font-weight: 800;
+  text-decoration: none;
+  /* this removes the underline */
+}
+
+/* navigation link when a link is hovered over */
+#navbar li a:hover {
+  color: #a49cba;
+  text-decoration: underline;
+}
+
+#flex {
+  display: flex;
+}
+
+/* this colors BOTH sidebars
+if you want to style them separately,
+create styles for #leftSidebar and #rightSidebar */
+aside {
+  background-color: var(--black);
+  width: 200px;
+  padding: 20px;
+  font-size: smaller;
+  /* this makes the sidebar text slightly smaller */
+}
+
+/* this is the color of the main content area,
+between the sidebars! */
+main {
+  background-color: var(--black);
+  flex: 1;
+  padding: 20px;
+  order: 2;
+}
+
+#leftSidebar {
+  order: 1;
+}
+
+footer {
+  background-color: #13092D;
+  /* background color for footer */
+  width: 100%;
+  height: 40px;
+  padding: 10px;
+  text-align: center;
+  /* this centers the footer text */
+}
+
+h1,
+h2,
+h3 {
+  color: var(--pink);
+}
+
+h1 {
+  font-size: 25px;
+}
+
+strong {
+  /* this styles bold text */
+  color: var(--pink);
+}
+
+/* this is just a cool box, it's the darker colored one */
+.box {
+  padding: 10px;
+}
+
+.legend {
+  border: 1px solid var(--pink);
+}
+
+.legend .title {
+  float: left;
+  margin: -0.5em 0 0;
+  padding: 0 .5em;
+  background: var(--black);
+}
+
+/* CSS for extras */
+
+#topBar {
+  width: 100%;
+  height: 30px;
+  padding: 10px;
+  font-size: smaller;
+  background-color: #13092D;
+}
+
+@media only screen and (max-width: 800px) {
+  #flex {
+    flex-wrap: wrap;
+  }
+
+  aside {
+    width: 100%;
+  }
+
+  /* the order of the items is adjusted here for responsiveness!
+since the sidebars would be too small on a mobile device.
+feel free to play around with the order!
+*/
+  main {
+    order: 1;
+  }
+
+  #leftSidebar {
+    order: 2;
+  }
+
+  #rightSidebar {
+    order: 3;
+  }
+
+  #navbar ul {
+    flex-wrap: wrap;
+  }
+}
+
+image {
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+}
+
+button.choice {
+  background-color: var(--lime);
+  border: none;
+  width: 100%;
+  height: 2em;
+}
+
+button.choice:hover {
+  background-color: #0ba632;
+}
+
+p.choice {
+  color: aquamarine;
+}
