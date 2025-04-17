@@ -1,0 +1,54 @@
+[
+    {
+        "id": "intro-1",
+        "text": "You spot a bar down the street in a rough area of the city. You just want to rest for a few minutes. Catch a breather from all the running- Maybe have a smoke.",
+        "next": "intro-2"
+    },
+    {
+        "id": "intro-2",
+        "text": "You take a peek at your watch on your wrist. 1:27 in the morning. It's way too early. Fuck.",
+        "choices": [
+            {
+                "text": "Look around the area",
+                "next": "intro-3",
+                "multi_choice": true
+            },
+            {
+                "text": "Go inside the bar",
+                "next": "intro-4"
+            }
+        ]
+    },
+    {
+        "id": "intro-3",
+        "text": "As you come closer to the bar, you inspect the area for anything suspicious. Nobody is here. The only thing you notice is a rat scurrying away after it notices you. Rats are the only animals you've seen in the city for a long time. You can't remember the last time you've seen a bird. It must have been years. No matter- The bar.",
+        "choices": [
+            {
+                "text": "Go inside the bar",
+                "next": "intro-4"
+            }
+        ]
+    },
+    {
+        "id": "intro-4",
+        "text": "It looks run-down, almost abandoned - if it wasnt for the red neon sign buzzing above the door. There's a faint light from behind the counter. Good.",
+        "next": "intro-5"
+    },
+    {
+        "id": "intro-5",
+        "text": "You can't see anyone inside. Maybe the place is abandoned after all. You step inside. A bell rings as you open the door.",
+        "next": "intro-6"
+    },
+    {
+        "id": "intro-6",
+        "text": "\"Coming! Just give me a second and I'll be right with ya.\" You hear a voice from the back of the bar.",
+        "choices": [
+            {
+                "if": "",
+                "text": "Look around the bar",
+                "next": "intro-7",
+                "multi_choice": true
+            }
+        ]
+    }
+]

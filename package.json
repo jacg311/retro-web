@@ -1,0 +1,19 @@
+{
+  "name": "retro-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html && copyfiles robots.txt ./dist"
+  },
+  "devDependencies": {
+    "@parcel/transformer-glsl": "^2.15.4",
+    "copyfiles": "^2.4.1",
+    "parcel": "^2.15.4",
+    "typescript": "^5.8.2"
+  },
+  "dependencies": {
+    "gl-matrix": "^3.4.3"
+  }
+}
